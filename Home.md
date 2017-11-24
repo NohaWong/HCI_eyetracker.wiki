@@ -2,9 +2,14 @@
 
 #  Introduction : 
 
-Pointing with a finger towards a screen is frustrating. It is tiring to raise an arm for a long time and the results are far from being very accurate. However track the eyes movement could be a good alternative to point objects directly.
+Pointing with a finger towards a screen is frustrating. It is tiring to raise an arm for a long time and the results are far from being very accurate. Therefore tracking the eye movements could be a good alternative to point objects directly for it is less tiring. However it is difficult to fixate a region for a long time and unconscious eye movements can happen and skew the results. 
+
+Objective : Find a solution to be accurate in pointing objects with the eyes all in taking in account unconscious eye movements that can occur 
 
 # Method : 
+To improve the accuracy of an eye tracking we decompose our interface into Voronoi regions corresponding to the locations of the widgets. Thus a widget is activated as soon as the gaze is in its Voronoi region.
+
+Steps of implementation : 
 * Create the User Interface composed of widgets 
 * Compute the Voronoi Diagram of this UI 
 * Use an Eye Tracker to obtain the coordinates of the gaze
